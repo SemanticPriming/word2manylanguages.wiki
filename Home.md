@@ -13,12 +13,12 @@ Word2vec
 
 2. What you might use as corpora for these models: The Subtitle Projects
   
-  a. http://crr.ugent.be/programs-data/subtitle-frequencies
-  b. https://link.springer.com/content/pdf/10.3758%252FBRM.41.4.977.pdf
-  c. https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00027/full
-  d. https://biblio.ugent.be/publication/599589/file/738788.pdf
-  e. There are bunch of languages, but this paper brings it together: https://psyarxiv.com/fcrmy/
-  f. Python package: https://github.com/jvparidon/subs2vec
+    a. http://crr.ugent.be/programs-data/subtitle-frequencies
+    b. https://link.springer.com/content/pdf/10.3758%252FBRM.41.4.977.pdf
+    c. https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00027/full
+    d. https://biblio.ugent.be/publication/599589/file/738788.pdf
+    e. There are bunch of languages, but this paper brings it together: https://psyarxiv.com/fcrmy/
+    f. Python package: https://github.com/jvparidon/subs2vec
 
 3. What you might use as dependent variables to assess if these models "work"
 
