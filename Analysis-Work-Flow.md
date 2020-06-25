@@ -27,5 +27,5 @@
 
 * Include code to recreate these models
 * Include word by dimension output as a data object
-* Include functions to calculate cosine/other similarity measures on the word by dimension data object (if python, we could us the many measures in scipy.spatial.distance
+* Include functions to calculate cosine/other similarity measures on the word by dimension data object (if python, we could us the many measures in scipy.spatial.distance)
  * Note that gensim's most_similar function provides the highest cosine on word by dimension data object
