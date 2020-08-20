@@ -3,6 +3,7 @@
 * No lemmatization or stemming
 * Remove all subtitle formatting
 * Remove documents that are near duplicates (https://github.com/seomoz/simhash-py)
+* Remove punctuation 
 
 ## Word2Vec Method
 
