@@ -2,8 +2,7 @@
 
 * No lemmatization or stemming
 * Remove all subtitle formatting
-* Remove documents where the 30 most frequent words did not cover at least 30% of the total number of tokens in that subtitle file
-* Remove documents that are near duplicates (they used duometer)
+* Remove documents that are near duplicates (https://github.com/seomoz/simhash-py)
 
 ## Word2Vec Method
 
